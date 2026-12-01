@@ -1,22 +1,32 @@
 namespace CasinoPlatform.Wallet.API.Controllers;
 
 using CasinoPlatform.Wallet.API.Constants;
+using CasinoPlatform.Wallet.Application.Interfaces;
+using CasinoPlatform.Wallet.Application.Models;
 using Microsoft.AspNetCore.Mvc;
+using System.ComponentModel.DataAnnotations;
 
 [ApiController]
 [Route(RouteConstants.WalletBasePath)]
-public class WalletController : ControllerBase
+public class WalletController(IWalletService walletService) : ControllerBase
 {
-    [HttpPost]
-    public async Task<IActionResult> CreateWallet()
+    [HttpPost(RouteConstants.CreateWalletPath)]
+    public async Task<IActionResult> CreateWallet([Required][FromBody] CreateWalletRequest request, CancellationToken ct)
     {
-        return Ok();
+        await walletService.CreateAsync(request, ct);
+        return Created();
     }
 
     [HttpGet(RouteConstants.GetWalletPath)]
-    public async Task<IActionResult> GetWallet()
+    public async Task<IActionResult> GetWallet([Required][FromRoute] Guid playerId, CancellationToken ct)
     {
-        return Ok();
+        var wallet = await walletService.GetAsync(playerId, ct);
+        if (wallet is null)
+        {
+            return NotFound();
+        }
+  
+        return Ok(wallet);
     }
 
     [HttpPost(RouteConstants.DepositPath)]
