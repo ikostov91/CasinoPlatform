@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "CasinoPlatform.Client": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
