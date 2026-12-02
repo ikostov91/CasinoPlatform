@@ -8,6 +8,8 @@ public class WalletTransaction
 
     public Guid WalletId { get; set;}
 
+    public Wallet Wallet { get; set; } = default!;
+
     public Guid OperationId { get; set; }
 
     public TransactionType Type { get; set; }

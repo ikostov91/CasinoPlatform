@@ -11,7 +11,7 @@ using System.ComponentModel.DataAnnotations;
 public class WalletController(IWalletService walletService) : ControllerBase
 {
     [HttpPost(RouteConstants.CreateWalletPath)]
-    public async Task<IActionResult> CreateWallet([Required][FromBody] CreateWalletRequest request, CancellationToken ct)
+    public async Task<IActionResult> CreateWallet([Required][FromBody] CreateWalletDto request, CancellationToken ct)
     {
         await walletService.CreateAsync(request, ct);
         return Created();

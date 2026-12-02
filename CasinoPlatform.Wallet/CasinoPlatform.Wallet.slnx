@@ -1,6 +1,6 @@
 <Solution>
-  <Project Path="CasinoPlatform.Wallet.Domain/CasinoPlatform.Wallet.Domain.csproj" Id="d5ac061a-3a98-49fc-a8d4-5a97dc9d27c7" />
-  <Project Path="src/CasinoPlatform.Wallet.API/CasinoPlatform.Wallet.API.csproj" Id="048b8d83-2d01-4964-8c6b-6d61d8cd4c9f" />
-  <Project Path="src/CasinoPlatform.Wallet.Application/CasinoPlatform.Wallet.Application.csproj" Id="023b7f2d-a2eb-49b6-90f6-a7e620d86c0d" />
-  <Project Path="src/CasinoPlatform.Wallet.Infrastructure/CasinoPlatform.Wallet.Infrastructure.csproj" Id="2f169eb5-79aa-441f-a7a0-8c083a3921d8" />
+  <Project Path="../../../../../../../../Repositories/CasinoPlatform/CasinoPlatform.Wallet/src/CasinoPlatform.Wallet.API/CasinoPlatform.Wallet.API.csproj" Id="048b8d83-2d01-4964-8c6b-6d61d8cd4c9f" />
+  <Project Path="../../../../../../../../Repositories/CasinoPlatform/CasinoPlatform.Wallet/src/CasinoPlatform.Wallet.Application/CasinoPlatform.Wallet.Application.csproj" Id="023b7f2d-a2eb-49b6-90f6-a7e620d86c0d" />
+  <Project Path="../../../../../../../../Repositories/CasinoPlatform/CasinoPlatform.Wallet/src/CasinoPlatform.Wallet.Domain/CasinoPlatform.Wallet.Domain.csproj" />
+  <Project Path="../../../../../../../../Repositories/CasinoPlatform/CasinoPlatform.Wallet/src/CasinoPlatform.Wallet.Infrastructure/CasinoPlatform.Wallet.Infrastructure.csproj" Id="2f169eb5-79aa-441f-a7a0-8c083a3921d8" />
 </Solution>

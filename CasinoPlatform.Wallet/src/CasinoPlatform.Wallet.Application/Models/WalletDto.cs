@@ -1,6 +1,6 @@
 ﻿namespace CasinoPlatform.Wallet.Application.Models;
 
-public class WalletResponse
+public class WalletDto
 {
     public Guid PlayerId { get; set; }
 
