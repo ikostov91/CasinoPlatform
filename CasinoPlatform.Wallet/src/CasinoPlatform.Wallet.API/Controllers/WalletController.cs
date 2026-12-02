@@ -13,8 +13,8 @@ public class WalletController(IWalletService walletService) : ControllerBase
     [HttpPost(RouteConstants.CreateWalletPath)]
     public async Task<IActionResult> CreateWallet([Required][FromBody] CreateWalletDto request, CancellationToken ct)
     {
-        await walletService.CreateAsync(request, ct);
-        return Created();
+        var wallet = await walletService.CreateAsync(request, ct);
+        return Ok(wallet);
     }
 
     [HttpGet(RouteConstants.GetWalletPath)]

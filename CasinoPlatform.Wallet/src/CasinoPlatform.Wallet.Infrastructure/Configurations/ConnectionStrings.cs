@@ -1,6 +1,6 @@
 ﻿namespace CasinoPlatform.Wallet.Infrastructure.Configurations;
 
-internal class ConnectionStrings
+public class ConnectionStrings
 {
-    internal string PostgresConnectionString { get; set; } = default!;
+    public string PostgresConnectionString { get; set; } = default!;
 }

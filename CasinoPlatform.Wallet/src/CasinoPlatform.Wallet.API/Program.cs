@@ -1,5 +1,6 @@
 using CasinoPlatform.Wallet.Application;
 using CasinoPlatform.Wallet.Infrastructure;
+using CasinoPlatform.Wallet.Infrastructure.Persistance.Initializers.Interfaces;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -12,6 +13,18 @@ builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 
 var app = builder.Build();
+
+using (var scope = app.Services.CreateScope())
+{
+    var dataInitializers = scope.ServiceProvider.GetServices<IDataInitializer>()
+        .OrderBy(x => x.Order)
+        .ToList();
+
+    foreach (var initializer in dataInitializers.OrderBy(x => x.Order))
+    {
+        await initializer.InitializeAsync();
+    }
+}
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())

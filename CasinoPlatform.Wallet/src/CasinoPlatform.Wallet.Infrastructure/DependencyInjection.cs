@@ -1,6 +1,8 @@
 ﻿using CasinoPlatform.Wallet.Application.Interfaces;
 using CasinoPlatform.Wallet.Infrastructure.Configurations;
 using CasinoPlatform.Wallet.Infrastructure.Persistance;
+using CasinoPlatform.Wallet.Infrastructure.Persistance.Initializers;
+using CasinoPlatform.Wallet.Infrastructure.Persistance.Initializers.Interfaces;
 using CasinoPlatform.Wallet.Infrastructure.Persistance.Repositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
@@ -22,6 +24,8 @@ public static class DependencyInjection
             });
 
         services.AddScoped<IWalletRepository, WalletRepository>();
+
+        services.AddTransient<IDataInitializer, DatabaseInitializer>();
 
         return services;
     }
