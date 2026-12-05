@@ -2,7 +2,7 @@
 
 namespace CasinoPlatform.Game.Application.Interfaces;
 
-public interface IGameService
+public interface IGameEngine
 {
-    Task<object> PlayRoundAsync(PlayGameRoundDto dto, CancellationToken ct);
+    GameResultDto Run(decimal betAmount);
 }

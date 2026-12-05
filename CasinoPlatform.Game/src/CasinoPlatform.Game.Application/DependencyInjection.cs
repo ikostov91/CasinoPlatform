@@ -8,7 +8,11 @@ public static class DependencyInjection
 {
     public static IServiceCollection RegisterApplicationServices(this IServiceCollection services)
     {
-        services.AddScoped<IGameService, GameService>();
+        services.AddSingleton<IRandomNumberGenerator, RandomNumberGenerator>();
+        services.AddSingleton<IPayoutMultiplier, PayoutMultiplier>();
+        services.AddSingleton<IGameEngine, GameEngine>();
+
+        services.AddScoped<IGameRoundService, GameRoundService>();
 
         return services;
     }

@@ -7,10 +7,10 @@ using Microsoft.AspNetCore.Mvc;
 
 [ApiController]
 [Route(RouteConstants.GameBasePath)]
-public class GameController(IGameService gameService) : ControllerBase
+public class GameController(IGameRoundService gameService) : ControllerBase
 {
-    [HttpPost(RouteConstants.BetOnGamePath)]
-    public async Task<IActionResult> PlayGameRoundAsync([FromBody] PlayGameRoundDto dto, CancellationToken ct)
+    [HttpPost(RouteConstants.RoundsPath)]
+    public async Task<IActionResult> PlayRound([FromBody] PlayRoundDto dto, CancellationToken ct)
     {
         var roundResult = await gameService.PlayRoundAsync(dto, ct);
         return Ok(roundResult);

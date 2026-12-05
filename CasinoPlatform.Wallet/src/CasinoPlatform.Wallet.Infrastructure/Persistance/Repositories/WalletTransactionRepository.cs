@@ -9,6 +9,7 @@ internal class WalletTransactionRepository(WalletDbContext dbContext) : IWalletT
     public Task<WalletTransaction?> GetByOperationIdAsync(Guid operationId, CancellationToken ct)
     {
         return dbContext.WalletTransactions
+            .AsNoTracking()
             .Include(x => x.Wallet)
             .SingleOrDefaultAsync(x => x.OperationId == operationId, ct);
     }

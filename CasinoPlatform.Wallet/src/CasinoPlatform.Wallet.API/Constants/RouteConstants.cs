@@ -10,5 +10,5 @@ public static class RouteConstants
     
     public const string WithdrawPath = $"{WalletBasePath}/withdraw";
 
-    public const string SettleBetPath = $"{WalletBasePath}/settle-bet";
+    public const string SettleBetPath = $"{WalletBasePath}/s2s/settle-bet";
 }

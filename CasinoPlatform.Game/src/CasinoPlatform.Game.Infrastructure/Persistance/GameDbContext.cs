@@ -5,7 +5,7 @@ using Microsoft.EntityFrameworkCore;
 
 internal class GameDbContext(DbContextOptions<GameDbContext> options) : DbContext(options)
 {
-    public DbSet<GameRound> Rounds { get; set; }
+    public DbSet<GameRound> GameRounds { get; set; }
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {

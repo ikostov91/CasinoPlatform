@@ -20,15 +20,22 @@ internal class GameRoundConfiguration : IEntityTypeConfiguration<GameRound>
             .IsRequired();
 
         builder
-            .Property(x => x.RoundId)
+            .Property(x => x.OperationId)
             .IsRequired();
 
         builder
-            .HasIndex(x => x.RoundId)
+            .HasIndex(x => x.OperationId)
             .IsUnique();
 
         builder
-            .Property(x => x.RoundId)
+            .Property(x => x.WinAmount)
             .IsRequired();
+
+        builder
+            .Property(x => x.BetAmount)
+            .IsRequired();
+
+        builder.Property(x => x.RowVersion)
+            .IsRowVersion();
     }
 }
