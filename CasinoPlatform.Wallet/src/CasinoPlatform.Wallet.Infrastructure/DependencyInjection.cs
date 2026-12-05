@@ -24,6 +24,7 @@ public static class DependencyInjection
             });
 
         services.AddScoped<IWalletRepository, WalletRepository>();
+        services.AddScoped<IWalletTransactionRepository, WalletTransactionRepository>();
 
         services.AddTransient<IDataInitializer, DatabaseInitializer>();
 

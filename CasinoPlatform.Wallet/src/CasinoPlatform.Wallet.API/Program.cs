@@ -1,3 +1,4 @@
+using CasinoPlatform.Wallet.API.Middleware;
 using CasinoPlatform.Wallet.Application;
 using CasinoPlatform.Wallet.Infrastructure;
 using CasinoPlatform.Wallet.Infrastructure.Persistance.Initializers.Interfaces;
@@ -22,11 +23,13 @@ using (var scope = app.Services.CreateScope())
 
     foreach (var initializer in dataInitializers.OrderBy(x => x.Order))
     {
-        await initializer.InitializeAsync();
+        await initializer.InitializeAsync(app.Environment.EnvironmentName);
     }
 }
 
 // Configure the HTTP request pipeline.
+app.UseMiddleware<ExceptionHandlingMiddleware>();
+
 if (app.Environment.IsDevelopment())
 {
     app.MapOpenApi();

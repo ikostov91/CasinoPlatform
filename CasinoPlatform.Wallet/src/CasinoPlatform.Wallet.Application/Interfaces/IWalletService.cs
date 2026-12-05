@@ -8,9 +8,9 @@ public interface IWalletService
 
     Task<WalletDto?> GetAsync(Guid playerId, CancellationToken ct);
 
-    Task DepositAsync(Guid playerId, decimal amount, CancellationToken ct);
+    Task<WalletDto> DepositAsync(DepositIntoWalletDto dto, CancellationToken ct);
 
-    Task WithdrawAsync(Guid playerId, decimal amount, CancellationToken cancellationToken = default);
+    Task<WalletDto> WithdrawAsync(WithdrawFromWalletDto dto, CancellationToken cancellationToken = default);
 
-    Task SettleBetAsync(Guid playerId, decimal amount, CancellationToken cancellationToken = default);
+    Task<WalletDto> SettleBetAsync(SettleBetDto dto, CancellationToken cancellationToken = default);
 }

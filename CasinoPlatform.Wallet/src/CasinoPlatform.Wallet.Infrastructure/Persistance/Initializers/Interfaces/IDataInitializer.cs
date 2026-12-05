@@ -4,5 +4,5 @@ public interface IDataInitializer
 {
     int Order { get; }
 
-    Task InitializeAsync();
+    Task InitializeAsync(string environment);
 }

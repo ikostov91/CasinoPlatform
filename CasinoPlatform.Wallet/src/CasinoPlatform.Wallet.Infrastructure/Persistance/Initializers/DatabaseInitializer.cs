@@ -1,14 +1,17 @@
-﻿using CasinoPlatform.Wallet.Infrastructure.Persistance.Initializers.Interfaces;
-using Microsoft.EntityFrameworkCore;
+﻿namespace CasinoPlatform.Wallet.Infrastructure.Persistance.Initializers;
 
-namespace CasinoPlatform.Wallet.Infrastructure.Persistance.Initializers;
+using Interfaces;
+using Microsoft.EntityFrameworkCore;
 
 internal class DatabaseInitializer(WalletDbContext dbContext) : IDataInitializer
 {
     public int Order => 0;
 
-    public async Task InitializeAsync()
+    public async Task InitializeAsync(string environment)
     {
-        await dbContext.Database.MigrateAsync();
+        if (environment.Equals("Development", StringComparison.OrdinalIgnoreCase))
+        {
+            await dbContext.Database.MigrateAsync();
+        }
     }
 }

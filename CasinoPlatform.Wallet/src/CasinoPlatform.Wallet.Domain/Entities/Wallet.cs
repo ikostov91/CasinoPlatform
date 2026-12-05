@@ -1,6 +1,4 @@
-﻿using System.ComponentModel.DataAnnotations;
-
-namespace CasinoPlatform.Wallet.Domain.Entities;
+﻿namespace CasinoPlatform.Wallet.Domain.Entities;
 
 public class Wallet
 {
@@ -10,7 +8,7 @@ public class Wallet
 
     public decimal Balance { get; set; }
 
-    public byte[] RowVersion { get; set; } = default!;
+    public uint RowVersion { get; set; } = default!;
 
     public ICollection<WalletTransaction> Transactions { get; set; } = [];
 }

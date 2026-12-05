@@ -10,7 +10,7 @@ using System.ComponentModel.DataAnnotations;
 [Route(RouteConstants.WalletBasePath)]
 public class WalletController(IWalletService walletService) : ControllerBase
 {
-    [HttpPost(RouteConstants.CreateWalletPath)]
+    [HttpPost]
     public async Task<IActionResult> CreateWallet([Required][FromBody] CreateWalletDto request, CancellationToken ct)
     {
         var wallet = await walletService.CreateAsync(request, ct);
@@ -30,20 +30,23 @@ public class WalletController(IWalletService walletService) : ControllerBase
     }
 
     [HttpPost(RouteConstants.DepositPath)]
-    public async Task<IActionResult> Deposit()
+    public async Task<IActionResult> Deposit([FromBody] DepositIntoWalletDto dto, CancellationToken ct)
     {
-        return Ok();
+        var wallet = await walletService.DepositAsync(dto, ct);
+        return Ok(wallet);
     }
 
     [HttpPost(RouteConstants.WithdrawPath)]
-    public async Task<IActionResult> Withdraw()
+    public async Task<IActionResult> Withdraw([FromBody] WithdrawFromWalletDto dto, CancellationToken ct)
     {
-        return Ok();
+        var wallet = await walletService.WithdrawAsync(dto, ct);
+        return Ok(wallet);
     }
 
     [HttpPost(RouteConstants.SettleBetPath)]
-    public async Task<IActionResult> SettleBet()
+    public async Task<IActionResult> SettleBet([FromBody] SettleBetDto dto, CancellationToken ct)
     {
-        return Ok();
+        var wallet = await walletService.SettleBetAsync(dto, ct);
+        return Ok(wallet);
     }
 }
