@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Client\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BC94BADD-3730-46A2-938F-9A442B473FFF}|CasinoPlatform.Client\\CasinoPlatform.Client.csproj|c:\\repositories\\casinoplatform\\casinoplatform.client\\casinoplatform.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BC94BADD-3730-46A2-938F-9A442B473FFF}|CasinoPlatform.Client\\CasinoPlatform.Client.csproj|solutionrelative:casinoplatform.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{01A421C9-BAAF-9FB3-7343-EB1B61A7C471}|CasinoPlatform.Client\\CasinoPlatform.Client.csproj|c:\\repositories\\casinoplatform\\casinoplatform.client\\casinoplatform.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01A421C9-BAAF-9FB3-7343-EB1B61A7C471}|CasinoPlatform.Client\\CasinoPlatform.Client.csproj|solutionrelative:casinoplatform.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,7 +24,7 @@
               "RelativeDocumentMoniker": "CasinoPlatform.Client\\Program.cs",
               "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Client\\CasinoPlatform.Client\\Program.cs",
               "RelativeToolTip": "CasinoPlatform.Client\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-01T20:28:45.68Z",
               "EditorCaption": "",

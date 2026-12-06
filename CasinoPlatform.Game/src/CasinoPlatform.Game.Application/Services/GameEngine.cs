@@ -5,7 +5,7 @@ using CasinoPlatform.Game.Domain.Enums;
 using Interfaces;
 
 public sealed class GameEngine(
-    IRandomNumberGenerator randomGenerator,
+    IProbabilityGenerator randomGenerator,
     IPayoutMultiplier payoutMultiplier) : IGameEngine
 {
     public GameResultDto Run(decimal betAmount)

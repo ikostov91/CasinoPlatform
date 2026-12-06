@@ -1,4 +1,5 @@
 ﻿using CasinoPlatform.Game.Application.Interfaces;
+using System.Security.Cryptography;
 
 namespace CasinoPlatform.Game.Application.Services;
 
@@ -13,9 +14,9 @@ public sealed class PayoutMultiplier : IPayoutMultiplier
 
         if (probability <= 90)
         {
-            return Random.Shared.Next(101, 201) / 100m;
+            return RandomNumberGenerator.GetInt32(101, 201) / 100m;
         }
 
-        return Random.Shared.Next(200, 1001) / 100m;
+        return RandomNumberGenerator.GetInt32(200, 1001) / 100m;
     }
 }

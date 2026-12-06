@@ -8,7 +8,6 @@ using CasinoPlatform.Game.Domain.Entities;
 using CasinoPlatform.Game.Domain.Enums;
 using CasinoPlatform.Game.Domain.Extensions;
 using Microsoft.Extensions.Logging;
-using System.Collections.Concurrent;
 
 public class GameRoundService(
     IGameRoundRepository roundRepository,
@@ -16,8 +15,6 @@ public class GameRoundService(
     IWalletClient walletClient,
     ILogger<GameRoundService> logger) : IGameRoundService
 {
-    private static readonly ConcurrentDictionary<Guid, SemaphoreSlim> Locks = new();
-
     public async Task<RoundResultDto> PlayRoundAsync(PlayRoundDto dto, CancellationToken ct)
     {
         var existingRound = await roundRepository.GetByOperationIdAsync(dto.OperationId, ct);
@@ -27,74 +24,6 @@ public class GameRoundService(
             return existingRound.ToDto();
         }
 
-        var semaphoreLock = Locks.GetOrAdd(dto.OperationId, new SemaphoreSlim(1, 1));
-        await semaphoreLock.WaitAsync(ct);
-
-        try
-        {
-            GameRound round;
-            if (existingRound is { Status: RoundStatus.Pending })
-            {
-                round = existingRound;
-            }
-            else
-            {
-                round = new GameRound
-                {
-                    PlayerId = dto.PlayerId,
-                    OperationId = dto.OperationId,
-                    BetAmount = dto.BetAmount,
-                    Status = RoundStatus.Pending
-                };
-
-                var gameResult = gameEngine.Run(round.BetAmount);
-
-                round.Outcome = RoundOutcome.FromGameResult(gameResult.Outcome);
-                round.Status = RoundStatus.Pending;
-                round.BetAmount = dto.BetAmount;
-                round.WinAmount = gameResult.WinAmount;
-
-                if (round.Id != default)
-                    await roundRepository.AddAsync(round, ct);
-                else
-                    await roundRepository.UpdateAsync(round, ct);
-            }
-
-            var settlementResult = await walletClient.SettleRoundAsync(round, ct);
-            round.BalanceAfter = settlementResult!.Balance;
-
-            if (settlementResult is null)
-            {
-                return round.ToDto();
-            }
-
-            if (settlementResult.IsRejected)
-            {
-                logger.LogWarning(
-                    "Round with operationId {OperationId} was rejected by the wallet service. Reason: {RejectionReason}.",
-                    dto.OperationId,
-                    settlementResult.RejectionReason);
-                round.Status = RoundStatus.Rejected;
-            }
-            else
-            {
-                round.Status = RoundStatus.Completed;
-            }
-
-            round.BalanceAfter = settlementResult.Balance;
-
-            await roundRepository.UpdateAsync(round, ct);
-
-            return round.ToDto();
-        }
-        finally
-        {
-            semaphoreLock.Release();
-        }
-    }
-
-    private static GameRound GetCurrentRound(PlayRoundDto dto, GameRound? existingRound)
-    {
         GameRound round;
         if (existingRound is { Status: RoundStatus.Pending })
         {
@@ -102,15 +31,48 @@ public class GameRoundService(
         }
         else
         {
+            var gameResult = gameEngine.Run(dto.BetAmount);
+
             round = new GameRound
             {
                 PlayerId = dto.PlayerId,
                 OperationId = dto.OperationId,
+                Outcome = RoundOutcome.FromGameResult(gameResult.Outcome),
                 BetAmount = dto.BetAmount,
-                Status = RoundStatus.Pending
+                Status = RoundStatus.Pending,
+                WinAmount = gameResult.WinAmount
             };
+
+            if (round.Id != default)
+                await roundRepository.UpdateAsync(round, ct);
+            else
+                await roundRepository.AddAsync(round, ct);
         }
 
-        return round;
+        var settlementResult = await walletClient.SettleRoundAsync(round, ct);
+
+        if (settlementResult is null)
+        {
+            return round.ToDto();
+        }
+
+        if (settlementResult.IsRejected)
+        {
+            logger.LogWarning(
+                "Round with operationId {OperationId} was rejected by the wallet service. Reason: {RejectionReason}.",
+                dto.OperationId,
+                settlementResult.RejectionReason);
+            round.Status = RoundStatus.Rejected;
+        }
+        else
+        {
+            round.Status = RoundStatus.Completed;
+        }
+
+        round.BalanceAfter = settlementResult.Balance;
+
+        await roundRepository.UpdateAsync(round, ct);
+
+        return round.ToDto();
     }
 }

@@ -2,14 +2,16 @@ using CasinoPlatform.Game.API.Middleware;
 using CasinoPlatform.Game.Application;
 using CasinoPlatform.Game.Infrastructure;
 using CasinoPlatform.Game.Infrastructure.Persistance.Initializers.Interfaces;
+using FluentValidation.AspNetCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
-builder.Services.RegisterApplicationServices();
+builder.Services.RegisterApplicationServices(builder.Configuration);
 builder.Services.RegisterInfrastructureServices(builder.Configuration);
 
 builder.Services.AddControllers();
+builder.Services.AddFluentValidationAutoValidation();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
 

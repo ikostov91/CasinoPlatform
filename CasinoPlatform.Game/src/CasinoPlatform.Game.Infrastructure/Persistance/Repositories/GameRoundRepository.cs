@@ -1,7 +1,9 @@
 ﻿namespace CasinoPlatform.Game.Infrastructure.Persistance.Repositories;
 
+using CasinoPlatform.Game.Application.Exceptions;
 using CasinoPlatform.Game.Application.Interfaces;
 using CasinoPlatform.Game.Domain.Entities;
+using CasinoPlatform.Game.Infrastructure.Persistance.Extensions;
 using Microsoft.EntityFrameworkCore;
 
 internal class GameRoundRepository(GameDbContext dbContext) : IGameRoundRepository
@@ -15,12 +17,28 @@ internal class GameRoundRepository(GameDbContext dbContext) : IGameRoundReposito
     public async Task AddAsync(GameRound round, CancellationToken ct)
     {
         await dbContext.GameRounds.AddAsync(round, ct);
-        await dbContext.SaveChangesAsync(ct);
+
+        try
+        {
+            await dbContext.SaveChangesAsync(ct);
+        }
+        catch (DbUpdateException ex) when (ex.IsDuplicateOperationId())
+        {
+            throw new GameRoundAlreadyPersistedException(round.OperationId);
+        }
     }
 
     public async Task UpdateAsync(GameRound round, CancellationToken ct)
     {
         dbContext.GameRounds.Update(round);
-        await dbContext.SaveChangesAsync(ct);
+
+        try
+        {
+            await dbContext.SaveChangesAsync(ct);
+        }
+        catch (DbUpdateException ex) when (ex.IsDuplicateOperationId())
+        {
+            throw new GameRoundAlreadyPersistedException(round.OperationId);
+        }
     }
 }

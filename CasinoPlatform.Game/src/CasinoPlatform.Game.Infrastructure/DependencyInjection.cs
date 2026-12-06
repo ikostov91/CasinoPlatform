@@ -2,13 +2,14 @@
 
 using CasinoPlatform.Game.Application.Interfaces;
 using CasinoPlatform.Game.Application.Interfaces.ExternalServices;
-using CasinoPlatform.Game.Application.Services;
 using CasinoPlatform.Game.Infrastructure.Configurations;
 using CasinoPlatform.Game.Infrastructure.ExternalClients;
 using CasinoPlatform.Game.Infrastructure.Persistance;
 using CasinoPlatform.Game.Infrastructure.Persistance.Initializers;
 using CasinoPlatform.Game.Infrastructure.Persistance.Initializers.Interfaces;
 using CasinoPlatform.Game.Infrastructure.Persistance.Repositories;
+using Medallion.Threading;
+using Medallion.Threading.Postgres;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -62,6 +63,9 @@ public static class DependencyInjection
 
             pipeline.AddTimeout(TimeSpan.FromSeconds(httpResilienceConfig.RequestTimeoutSeconds));
         });
+
+        services.AddSingleton<IDistributedLockProvider>(
+            (_) => new PostgresDistributedSynchronizationProvider(connectionStrings!.PostgresConnectionString));
 
         return services;
     }

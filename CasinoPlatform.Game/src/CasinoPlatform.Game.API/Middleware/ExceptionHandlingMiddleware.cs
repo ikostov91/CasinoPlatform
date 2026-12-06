@@ -1,8 +1,9 @@
 namespace CasinoPlatform.Game.API.Middleware;
 
+using CasinoPlatform.Game.Application.Exceptions;
+using Microsoft.AspNetCore.Mvc;
 using System.Diagnostics;
 using System.Text.Json;
-using Microsoft.AspNetCore.Mvc;
 
 public sealed class ExceptionHandlingMiddleware(
     RequestDelegate next,
@@ -24,6 +25,34 @@ public sealed class ExceptionHandlingMiddleware(
                 "Request {Method} {Path} was canceled by the client.",
                 context.Request.Method,
                 context.Request.Path);
+        }
+        catch (OperationInProgressException exception)
+        {
+            await WriteResponseAsync(
+                context,
+                StatusCodes.Status409Conflict,
+                "Operation in progress",
+                exception.Message,
+                exception,
+                new Dictionary<string, object?>
+                {
+                    ["operationId"] = exception.OperationId
+                }
+            );
+        }
+        catch (GameRoundAlreadyPersistedException exception)
+        {
+            await WriteResponseAsync(
+                context,
+                StatusCodes.Status409Conflict,
+                "Game round already persisted",
+                exception.Message,
+                exception,
+                new Dictionary<string, object?>
+                {
+                    ["operationId"] = exception.OperationId
+                }
+            );
         }
         catch (NotImplementedException exception)
         {

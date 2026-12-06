@@ -157,6 +157,12 @@ public class WalletService(
             throw new WalletNotFoundException(dto.PlayerId);
         }
 
+        if (wallet.Balance <= 0)
+        {
+            logger.LogError("Bet settlement failed. Insufficient balance for playerId: {PlayerId}", dto.PlayerId);
+            throw new InsufficientBalanceException(dto.PlayerId, dto.BetAmount, wallet.Balance);
+        }
+
         var oldBalance = wallet.Balance;
         var newBalance = oldBalance - dto.BetAmount + dto.WinAmount;
 

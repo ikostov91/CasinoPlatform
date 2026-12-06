@@ -3,68 +3,120 @@
   "WorkspaceRootPath": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\models\\walletsettlementresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\models\\walletsettlementresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\services\\gameroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\services\\gameroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\persistance\\entityconfigurations\\gameroundconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\persistance\\entityconfigurations\\gameroundconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E4B3B9C7-DE42-4C91-888B-1AE200DB2A74}|src\\CasinoPlatform.Game.Domain\\CasinoPlatform.Game.Domain.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.domain\\entities\\gameround.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4B3B9C7-DE42-4C91-888B-1AE200DB2A74}|src\\CasinoPlatform.Game.Domain\\CasinoPlatform.Game.Domain.csproj|solutionrelative:src\\casinoplatform.game.domain\\entities\\gameround.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{92F0252A-98B9-4EC5-A32B-5750287470EE}|src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.api\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{92F0252A-98B9-4EC5-A32B-5750287470EE}|src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj|solutionrelative:src\\casinoplatform.game.api\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\externalclients\\walletclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\externalclients\\walletclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\services\\gameengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\services\\gameengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{92F0252A-98B9-4EC5-A32B-5750287470EE}|src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92F0252A-98B9-4EC5-A32B-5750287470EE}|src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj|solutionrelative:src\\casinoplatform.game.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\persistance\\gamedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\persistance\\gamedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E4B3B9C7-DE42-4C91-888B-1AE200DB2A74}|src\\CasinoPlatform.Game.Domain\\CasinoPlatform.Game.Domain.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.domain\\enums\\settlementoutcome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4B3B9C7-DE42-4C91-888B-1AE200DB2A74}|src\\CasinoPlatform.Game.Domain\\CasinoPlatform.Game.Domain.csproj|solutionrelative:src\\casinoplatform.game.domain\\enums\\settlementoutcome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\externalclients\\models\\settleroundrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\externalclients\\models\\settleroundrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{92F0252A-98B9-4EC5-A32B-5750287470EE}|src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.api\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92F0252A-98B9-4EC5-A32B-5750287470EE}|src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj|solutionrelative:src\\casinoplatform.game.api\\controllers\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{92F0252A-98B9-4EC5-A32B-5750287470EE}|src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{92F0252A-98B9-4EC5-A32B-5750287470EE}|src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj|solutionrelative:src\\casinoplatform.game.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\configurations\\httpclientresilienceconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\configurations\\httpclientresilienceconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\services\\lockedgameroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\services\\lockedgameroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{92F0252A-98B9-4EC5-A32B-5750287470EE}|src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{92F0252A-98B9-4EC5-A32B-5750287470EE}|src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj|solutionrelative:src\\casinoplatform.game.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E4B3B9C7-DE42-4C91-888B-1AE200DB2A74}|src\\CasinoPlatform.Game.Domain\\CasinoPlatform.Game.Domain.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.domain\\enums\\roundoutcome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E4B3B9C7-DE42-4C91-888B-1AE200DB2A74}|src\\CasinoPlatform.Game.Domain\\CasinoPlatform.Game.Domain.csproj|solutionrelative:src\\casinoplatform.game.domain\\enums\\roundoutcome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{92F0252A-98B9-4EC5-A32B-5750287470EE}|src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{92F0252A-98B9-4EC5-A32B-5750287470EE}|src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj|solutionrelative:src\\casinoplatform.game.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\models\\walletsettlementresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\models\\walletsettlementresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\exceptions\\operationinprogressexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\exceptions\\operationinprogressexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\persistance\\repositories\\gameroundrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\persistance\\repositories\\gameroundrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\exceptions\\gameroundalreadypersistedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\exceptions\\gameroundalreadypersistedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\persistance\\extensions\\dbupdateexceptionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\persistance\\extensions\\dbupdateexceptionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\casinoplatform.game.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\casinoplatform.game.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\persistance\\entityconfigurations\\gameroundconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\persistance\\entityconfigurations\\gameroundconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\services\\gameengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\services\\gameengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\configurations\\connectionstrings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\configurations\\connectionstrings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\mapping\\gameroundmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\mapping\\gameroundmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\interfaces\\iprobabilitygenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\interfaces\\iprobabilitygenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\services\\probabilitygenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\services\\probabilitygenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\services\\payoutmultiplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\services\\payoutmultiplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\services\\randomnumbergenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\services\\randomnumbergenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\configurations\\httpclientresilienceconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\configurations\\httpclientresilienceconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\externalclients\\models\\settleroundrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\externalclients\\models\\settleroundrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\models\\roundresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\models\\roundresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4B3B9C7-DE42-4C91-888B-1AE200DB2A74}|src\\CasinoPlatform.Game.Domain\\CasinoPlatform.Game.Domain.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.domain\\entities\\gameround.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4B3B9C7-DE42-4C91-888B-1AE200DB2A74}|src\\CasinoPlatform.Game.Domain\\CasinoPlatform.Game.Domain.csproj|solutionrelative:src\\casinoplatform.game.domain\\entities\\gameround.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\persistance\\gamedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\persistance\\gamedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4B3B9C7-DE42-4C91-888B-1AE200DB2A74}|src\\CasinoPlatform.Game.Domain\\CasinoPlatform.Game.Domain.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.domain\\enums\\roundoutcome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4B3B9C7-DE42-4C91-888B-1AE200DB2A74}|src\\CasinoPlatform.Game.Domain\\CasinoPlatform.Game.Domain.csproj|solutionrelative:src\\casinoplatform.game.domain\\enums\\roundoutcome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{92F0252A-98B9-4EC5-A32B-5750287470EE}|src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
@@ -79,10 +131,6 @@
       "RelativeMoniker": "D:0:0:{92F0252A-98B9-4EC5-A32B-5750287470EE}|src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj|solutionrelative:src\\casinoplatform.game.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Migrations\\20261205152921_InitialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Migrations\\20261205152921_InitialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\persistance\\gamedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\persistance\\gamedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -91,28 +139,12 @@
       "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\interfaces\\ipayoutmultiplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\interfaces\\irandomnumbergenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\interfaces\\irandomnumbergenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\casinoplatform.game.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\casinoplatform.game.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\interfaces\\externalservices\\iwalletclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\interfaces\\externalservices\\iwalletclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E4B3B9C7-DE42-4C91-888B-1AE200DB2A74}|src\\CasinoPlatform.Game.Domain\\CasinoPlatform.Game.Domain.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.domain\\extensions\\roundoutcomeextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E4B3B9C7-DE42-4C91-888B-1AE200DB2A74}|src\\CasinoPlatform.Game.Domain\\CasinoPlatform.Game.Domain.csproj|solutionrelative:src\\casinoplatform.game.domain\\extensions\\roundoutcomeextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\mapping\\gameroundmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\mapping\\gameroundmapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\models\\roundresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\models\\roundresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\interfaces\\igameroundrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -135,10 +167,6 @@
       "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\interfaces\\igameengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\interfaces\\igameroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\interfaces\\igameroundservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -159,20 +187,16 @@
       "RelativeMoniker": "D:0:0:{92F0252A-98B9-4EC5-A32B-5750287470EE}|src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj|solutionrelative:src\\casinoplatform.game.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{92F0252A-98B9-4EC5-A32B-5750287470EE}|src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{92F0252A-98B9-4EC5-A32B-5750287470EE}|src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj|solutionrelative:src\\casinoplatform.game.api\\middleware\\exceptionhandlingmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\persistance\\initializers\\interfaces\\idatainitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\persistance\\initializers\\interfaces\\idatainitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\configurations\\connectionstrings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\configurations\\connectionstrings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.application\\casinoplatform.game.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{8EB09ADE-E25E-4898-9F49-FC1EAA0B76BE}|src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj|solutionrelative:src\\casinoplatform.game.application\\casinoplatform.game.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|c:\\repositories\\casinoplatform\\casinoplatform.game\\src\\casinoplatform.game.infrastructure\\persistance\\migrations\\20261205152921_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{541A8981-E380-4F67-9ADF-CC80C7B6AE24}|src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj|solutionrelative:src\\casinoplatform.game.infrastructure\\persistance\\migrations\\20261205152921_initialmigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -182,45 +206,31 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "GameController.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Controllers\\GameController.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.API\\Controllers\\GameController.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Controllers\\GameController.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.API\\Controllers\\GameController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:11:47.456Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "GameRoundService.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Services\\GameRoundService.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Services\\GameRoundService.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Services\\GameRoundService.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Services\\GameRoundService.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAWwDsAAABBAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:29:12Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 4,
+              "Title": "SettlementOutcome.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Enums\\SettlementOutcome.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Domain\\Enums\\SettlementOutcome.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Enums\\SettlementOutcome.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Domain\\Enums\\SettlementOutcome.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T08:22:08.909Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "WalletClient.cs",
               "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\ExternalClients\\WalletClient.cs",
               "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\ExternalClients\\WalletClient.cs",
               "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\ExternalClients\\WalletClient.cs",
               "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\ExternalClients\\WalletClient.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAD4vyQAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAACQAAAAAAAAAAADgvzUAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-05T14:55:01.556Z",
               "EditorCaption": "",
@@ -228,43 +238,85 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "GameEngine.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Services\\GameEngine.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Services\\GameEngine.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Services\\GameEngine.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Services\\GameEngine.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAABgAAAAEAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "WalletSettlementResultDto.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Models\\WalletSettlementResultDto.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Models\\WalletSettlementResultDto.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Models\\WalletSettlementResultDto.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Models\\WalletSettlementResultDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA9wBIAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T14:11:19.647Z",
+              "WhenOpened": "2026-12-05T14:59:11.961Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "GameRound.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Entities\\GameRound.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Domain\\Entities\\GameRound.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Entities\\GameRound.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Domain\\Entities\\GameRound.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAtwAoAAAAQAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "ExceptionHandlingMiddleware.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.API\\Middleware\\ExceptionHandlingMiddleware.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAArwHoAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:21:19.493Z",
+              "WhenOpened": "2026-12-05T13:31:42.717Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "GameRoundConfiguration.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\EntityConfigurations\\GameRoundConfiguration.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\EntityConfigurations\\GameRoundConfiguration.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\EntityConfigurations\\GameRoundConfiguration.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\EntityConfigurations\\GameRoundConfiguration.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAmwCUAAAAAAAAAAAAAAA==",
+              "Title": "GameRoundService.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Services\\GameRoundService.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Services\\GameRoundService.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Services\\GameRoundService.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Services\\GameRoundService.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwEEAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:22:29.788Z",
+              "WhenOpened": "2026-12-05T13:29:12Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameController.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Controllers\\GameController.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.API\\Controllers\\GameController.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Controllers\\GameController.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.API\\Controllers\\GameController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAIAxwA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T13:11:47.456Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LockedGameRoundService.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Services\\LockedGameRoundService.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Services\\LockedGameRoundService.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Services\\LockedGameRoundService.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Services\\LockedGameRoundService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T07:10:16.758Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.API\\appsettings.json",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\appsettings.json",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.API\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-05T13:14:47.735Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
@@ -276,7 +328,7 @@
               "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.API\\appsettings.Development.json",
               "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\appsettings.Development.json",
               "RelativeToolTip": "src\\CasinoPlatform.Game.API\\appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-12-05T13:15:10.112Z",
               "EditorCaption": "",
@@ -284,69 +336,41 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "GameDbContextFactory.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\GameDbContextFactory.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\GameDbContextFactory.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\GameDbContextFactory.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\GameDbContextFactory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\DependencyInjection.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:25:40.757Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "SettleRoundRequestDto.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\ExternalClients\\Models\\SettleRoundRequestDto.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\ExternalClients\\Models\\SettleRoundRequestDto.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\ExternalClients\\Models\\SettleRoundRequestDto.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\ExternalClients\\Models\\SettleRoundRequestDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T15:49:53.443Z",
+              "WhenOpened": "2026-12-05T13:11:22.133Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "HttpClientResilienceConfiguration.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Configurations\\HttpClientResilienceConfiguration.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\Configurations\\HttpClientResilienceConfiguration.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Configurations\\HttpClientResilienceConfiguration.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\Configurations\\HttpClientResilienceConfiguration.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAzwBAAAAAkAAAAAAAAAA==",
+              "Title": "OperationInProgressException.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Exceptions\\OperationInProgressException.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Exceptions\\OperationInProgressException.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Exceptions\\OperationInProgressException.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Exceptions\\OperationInProgressException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T15:20:20.11Z",
+              "WhenOpened": "2026-12-06T06:56:04.731Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\appsettings.json",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.API\\appsettings.json",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\appsettings.json",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.API\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-05T13:14:47.735Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
               "Title": "DependencyInjection.cs",
               "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\DependencyInjection.cs",
               "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\DependencyInjection.cs",
               "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\DependencyInjection.cs",
               "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\DependencyInjection.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAswCsAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAADEAAAAAAAAAAAAQwEMAAABwAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-05T13:11:39.794Z",
               "EditorCaption": "",
@@ -355,160 +379,62 @@
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "RoundOutcome.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Enums\\RoundOutcome.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Domain\\Enums\\RoundOutcome.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Enums\\RoundOutcome.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Domain\\Enums\\RoundOutcome.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAMAAAAAAAAAA==",
+              "Title": "GameRoundRepository.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Repositories\\GameRoundRepository.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Repositories\\GameRoundRepository.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Repositories\\GameRoundRepository.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Repositories\\GameRoundRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:57:41.136Z",
+              "WhenOpened": "2026-12-06T07:14:04.761Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "WalletSettlementResultDto.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Models\\WalletSettlementResultDto.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Models\\WalletSettlementResultDto.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Models\\WalletSettlementResultDto.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Models\\WalletSettlementResultDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAANAAAAAAAAAA==",
+              "Title": "GameRoundAlreadyPersistedException.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Exceptions\\GameRoundAlreadyPersistedException.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Exceptions\\GameRoundAlreadyPersistedException.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Exceptions\\GameRoundAlreadyPersistedException.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Exceptions\\GameRoundAlreadyPersistedException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T14:59:11.961Z",
+              "WhenOpened": "2026-12-06T07:16:29.942Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 14,
-              "Title": "PayoutMultiplier.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Services\\PayoutMultiplier.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Services\\PayoutMultiplier.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Services\\PayoutMultiplier.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Services\\PayoutMultiplier.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAEAAAAAAAAAA==",
+              "Title": "DbUpdateExceptionExtensions.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Extensions\\DbUpdateExceptionExtensions.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Extensions\\DbUpdateExceptionExtensions.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Extensions\\DbUpdateExceptionExtensions.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Extensions\\DbUpdateExceptionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T14:13:43.975Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "RandomNumberGenerator.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Services\\RandomNumberGenerator.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Services\\RandomNumberGenerator.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Services\\RandomNumberGenerator.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Services\\RandomNumberGenerator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T14:08:01.744Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.API\\Properties\\launchSettings.json",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Properties\\launchSettings.json",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.API\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-05T15:29:33.146Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "IPayoutMultiplier.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IPayoutMultiplier.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Interfaces\\IPayoutMultiplier.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IPayoutMultiplier.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Interfaces\\IPayoutMultiplier.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAALAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T14:13:22.02Z",
+              "WhenOpened": "2026-12-06T07:14:40.288Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 17,
-              "Title": "CasinoPlatform.Game.API",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-05T13:16:38.703Z",
-              "EditorCaption": "",
-              "OwnerCaption": "CasinoPlatform.Game.API"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Program.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.API\\Program.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Program.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.API\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Title": "GameEngine.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Services\\GameEngine.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Services\\GameEngine.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Services\\GameEngine.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Services\\GameEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:15:41.008Z",
+              "WhenOpened": "2026-12-06T07:11:35.837Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "GameDbContext.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\GameDbContext.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\GameDbContext.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\GameDbContext.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\GameDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:25:11.689Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "IRandomNumberGenerator.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IRandomNumberGenerator.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Interfaces\\IRandomNumberGenerator.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IRandomNumberGenerator.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Interfaces\\IRandomNumberGenerator.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA/AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T14:06:41.391Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "20261205152921_InitialMigration.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Migrations\\20261205152921_InitialMigration.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Migrations\\20261205152921_InitialMigration.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Migrations\\20261205152921_InitialMigration.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Migrations\\20261205152921_InitialMigration.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T15:29:21.676Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 15,
               "Title": "CasinoPlatform.Game.Infrastructure",
               "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj",
               "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\CasinoPlatform.Game.Infrastructure.csproj",
@@ -522,245 +448,21 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
-              "Title": "IWalletClient.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\ExternalServices\\IWalletClient.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Interfaces\\ExternalServices\\IWalletClient.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\ExternalServices\\IWalletClient.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Interfaces\\ExternalServices\\IWalletClient.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "DocumentIndex": 16,
+              "Title": "GameRoundConfiguration.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\EntityConfigurations\\GameRoundConfiguration.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\EntityConfigurations\\GameRoundConfiguration.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\EntityConfigurations\\GameRoundConfiguration.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\EntityConfigurations\\GameRoundConfiguration.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAmwCUAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T14:49:03.419Z",
+              "WhenOpened": "2026-12-05T13:22:29.788Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "RoundOutcomeExtensions.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Extensions\\RoundOutcomeExtensions.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Domain\\Extensions\\RoundOutcomeExtensions.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Extensions\\RoundOutcomeExtensions.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Domain\\Extensions\\RoundOutcomeExtensions.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T14:42:25.842Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "GameRoundMapping.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Mapping\\GameRoundMapping.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Mapping\\GameRoundMapping.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Mapping\\GameRoundMapping.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Mapping\\GameRoundMapping.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:52:55.555Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "IGameRoundRepository.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IGameRoundRepository.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Interfaces\\IGameRoundRepository.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IGameRoundRepository.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Interfaces\\IGameRoundRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:27:08.368Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "RoundResultDto.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Models\\RoundResultDto.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Models\\RoundResultDto.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Models\\RoundResultDto.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Models\\RoundResultDto.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAIAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:51:38.683Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "GameResultDto.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Models\\GameResultDto.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Models\\GameResultDto.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Models\\GameResultDto.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Models\\GameResultDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T14:25:05.344Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "GameResult.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Enums\\GameResult.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Domain\\Enums\\GameResult.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Enums\\GameResult.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Domain\\Enums\\GameResult.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAArAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T14:37:05.193Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "RoundStatus.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Enums\\RoundStatus.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Domain\\Enums\\RoundStatus.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Enums\\RoundStatus.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Domain\\Enums\\RoundStatus.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:20:16.842Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 32,
-              "Title": "IGameEngine.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IGameEngine.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Interfaces\\IGameEngine.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IGameEngine.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Interfaces\\IGameEngine.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAATAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T14:10:51.772Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "DependencyInjection.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\DependencyInjection.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\DependencyInjection.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\DependencyInjection.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\DependencyInjection.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:11:22.133Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 34,
-              "Title": "IGameRoundService.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IGameRoundService.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Interfaces\\IGameRoundService.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IGameRoundService.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Interfaces\\IGameRoundService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:27:08.848Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 35,
-              "Title": "PlayRoundDto.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Models\\PlayRoundDto.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Models\\PlayRoundDto.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Models\\PlayRoundDto.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Models\\PlayRoundDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:30:04.343Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "RouteConstants.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Constants\\RouteConstants.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.API\\Constants\\RouteConstants.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Constants\\RouteConstants.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.API\\Constants\\RouteConstants.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:12:03.897Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 37,
-              "Title": "DatabaseInitializer.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Initializers\\DatabaseInitializer.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Initializers\\DatabaseInitializer.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Initializers\\DatabaseInitializer.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Initializers\\DatabaseInitializer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:19:42.139Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 38,
-              "Title": "Dockerfile",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Dockerfile",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.API\\Dockerfile",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Dockerfile",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.API\\Dockerfile",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-12-05T13:33:53.865Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 39,
-              "Title": "ExceptionHandlingMiddleware.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Middleware\\ExceptionHandlingMiddleware.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.API\\Middleware\\ExceptionHandlingMiddleware.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Middleware\\ExceptionHandlingMiddleware.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.API\\Middleware\\ExceptionHandlingMiddleware.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:31:42.717Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 40,
-              "Title": "IDataInitializer.cs",
-              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Initializers\\Interfaces\\IDataInitializer.cs",
-              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Initializers\\Interfaces\\IDataInitializer.cs",
-              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Initializers\\Interfaces\\IDataInitializer.cs",
-              "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Initializers\\Interfaces\\IDataInitializer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T13:23:36.422Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 18,
               "Title": "ConnectionStrings.cs",
               "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Configurations\\ConnectionStrings.cs",
               "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\Configurations\\ConnectionStrings.cs",
@@ -774,7 +476,391 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IProbabilityGenerator.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IProbabilityGenerator.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Interfaces\\IProbabilityGenerator.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IProbabilityGenerator.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Interfaces\\IProbabilityGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T14:06:41.391Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProbabilityGenerator.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Services\\ProbabilityGenerator.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Services\\ProbabilityGenerator.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Services\\ProbabilityGenerator.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Services\\ProbabilityGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T14:08:01.744Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "PayoutMultiplier.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Services\\PayoutMultiplier.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Services\\PayoutMultiplier.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Services\\PayoutMultiplier.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Services\\PayoutMultiplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T14:13:43.975Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "GameRoundMapping.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Mapping\\GameRoundMapping.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Mapping\\GameRoundMapping.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Mapping\\GameRoundMapping.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Mapping\\GameRoundMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T13:52:55.555Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "HttpClientResilienceConfiguration.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Configurations\\HttpClientResilienceConfiguration.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\Configurations\\HttpClientResilienceConfiguration.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Configurations\\HttpClientResilienceConfiguration.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\Configurations\\HttpClientResilienceConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T15:20:20.11Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SettleRoundRequestDto.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\ExternalClients\\Models\\SettleRoundRequestDto.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\ExternalClients\\Models\\SettleRoundRequestDto.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\ExternalClients\\Models\\SettleRoundRequestDto.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\ExternalClients\\Models\\SettleRoundRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T15:49:53.443Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "RoundResultDto.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Models\\RoundResultDto.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Models\\RoundResultDto.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Models\\RoundResultDto.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Models\\RoundResultDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T13:51:38.683Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "GameRound.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Entities\\GameRound.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Domain\\Entities\\GameRound.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Entities\\GameRound.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Domain\\Entities\\GameRound.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAtwAoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T13:21:19.493Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GameDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\GameDbContextFactory.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\GameDbContextFactory.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\GameDbContextFactory.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\GameDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T13:25:40.757Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RoundOutcome.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Enums\\RoundOutcome.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Domain\\Enums\\RoundOutcome.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Enums\\RoundOutcome.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Domain\\Enums\\RoundOutcome.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T13:57:41.136Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-05T15:29:33.146Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IPayoutMultiplier.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IPayoutMultiplier.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Interfaces\\IPayoutMultiplier.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IPayoutMultiplier.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Interfaces\\IPayoutMultiplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T14:13:22.02Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CasinoPlatform.Game.API",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.API\\CasinoPlatform.Game.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-05T13:16:38.703Z",
+              "OwnerCaption": "CasinoPlatform.Game.API"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Program.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.API\\Program.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Program.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T13:15:41.008Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "GameDbContext.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\GameDbContext.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\GameDbContext.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\GameDbContext.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\GameDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T13:25:11.689Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20261205152921_InitialMigration.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Migrations\\20261205152921_InitialMigration.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Migrations\\20261205152921_InitialMigration.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Migrations\\20261205152921_InitialMigration.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Migrations\\20261205152921_InitialMigration.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T15:29:21.676Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IWalletClient.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\ExternalServices\\IWalletClient.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Interfaces\\ExternalServices\\IWalletClient.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\ExternalServices\\IWalletClient.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Interfaces\\ExternalServices\\IWalletClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T14:49:03.419Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "RoundOutcomeExtensions.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Extensions\\RoundOutcomeExtensions.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Domain\\Extensions\\RoundOutcomeExtensions.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Extensions\\RoundOutcomeExtensions.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Domain\\Extensions\\RoundOutcomeExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T14:42:25.842Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "IGameRoundRepository.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IGameRoundRepository.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Interfaces\\IGameRoundRepository.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IGameRoundRepository.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Interfaces\\IGameRoundRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T13:27:08.368Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "GameResultDto.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Models\\GameResultDto.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Models\\GameResultDto.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Models\\GameResultDto.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Models\\GameResultDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T14:25:05.344Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GameResult.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Enums\\GameResult.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Domain\\Enums\\GameResult.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Enums\\GameResult.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Domain\\Enums\\GameResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T14:37:05.193Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "RoundStatus.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Enums\\RoundStatus.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Domain\\Enums\\RoundStatus.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Domain\\Enums\\RoundStatus.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Domain\\Enums\\RoundStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T13:20:16.842Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IGameEngine.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IGameEngine.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Interfaces\\IGameEngine.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IGameEngine.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Interfaces\\IGameEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T14:10:51.772Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IGameRoundService.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IGameRoundService.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Interfaces\\IGameRoundService.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Interfaces\\IGameRoundService.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Interfaces\\IGameRoundService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T13:27:08.848Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 42,
+              "Title": "PlayRoundDto.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Models\\PlayRoundDto.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\Models\\PlayRoundDto.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\Models\\PlayRoundDto.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Application\\Models\\PlayRoundDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T13:30:04.343Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "RouteConstants.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Constants\\RouteConstants.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.API\\Constants\\RouteConstants.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Constants\\RouteConstants.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.API\\Constants\\RouteConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T13:12:03.897Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "DatabaseInitializer.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Initializers\\DatabaseInitializer.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Initializers\\DatabaseInitializer.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Initializers\\DatabaseInitializer.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Initializers\\DatabaseInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T13:19:42.139Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Dockerfile",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.API\\Dockerfile",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.API\\Dockerfile",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.API\\Dockerfile",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-05T13:33:53.865Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IDataInitializer.cs",
+              "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Initializers\\Interfaces\\IDataInitializer.cs",
+              "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Initializers\\Interfaces\\IDataInitializer.cs",
+              "ToolTip": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Initializers\\Interfaces\\IDataInitializer.cs",
+              "RelativeToolTip": "src\\CasinoPlatform.Game.Infrastructure\\Persistance\\Initializers\\Interfaces\\IDataInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T13:23:36.422Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
               "Title": "CasinoPlatform.Game.Application",
               "DocumentMoniker": "C:\\Repositories\\CasinoPlatform\\CasinoPlatform.Game\\src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj",
               "RelativeDocumentMoniker": "src\\CasinoPlatform.Game.Application\\CasinoPlatform.Game.Application.csproj",
@@ -783,7 +869,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-12-05T13:28:53.33Z",
-              "EditorCaption": "",
               "OwnerCaption": "CasinoPlatform.Game.Application"
             }
           ]

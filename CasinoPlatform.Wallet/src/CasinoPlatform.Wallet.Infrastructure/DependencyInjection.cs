@@ -4,6 +4,8 @@ using CasinoPlatform.Wallet.Infrastructure.Persistance;
 using CasinoPlatform.Wallet.Infrastructure.Persistance.Initializers;
 using CasinoPlatform.Wallet.Infrastructure.Persistance.Initializers.Interfaces;
 using CasinoPlatform.Wallet.Infrastructure.Persistance.Repositories;
+using Medallion.Threading;
+using Medallion.Threading.Postgres;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -27,6 +29,9 @@ public static class DependencyInjection
         services.AddScoped<IWalletTransactionRepository, WalletTransactionRepository>();
 
         services.AddTransient<IDataInitializer, DatabaseInitializer>();
+
+        services.AddSingleton<IDistributedLockProvider>(
+            (_) => new PostgresDistributedSynchronizationProvider(connectionStrings!.PostgresConnectionString));
 
         return services;
     }

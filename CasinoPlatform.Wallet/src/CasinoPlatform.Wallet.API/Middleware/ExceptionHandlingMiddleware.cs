@@ -35,6 +35,15 @@ public sealed class ExceptionHandlingMiddleware(
                 exception.Message,
                 exception);
         }
+        catch (WalletAlreadyCreatedException exception)
+        {
+            await WriteResponseAsync(
+                context,
+                StatusCodes.Status409Conflict,
+                "Wallet already created",
+                exception.Message,
+                exception);
+        }
         catch (InsufficientBalanceException exception)
         {
             await WriteResponseAsync(
