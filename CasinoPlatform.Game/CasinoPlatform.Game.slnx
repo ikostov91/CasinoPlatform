@@ -1,6 +1,9 @@
 <Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/tests/" />
   <Project Path="src/CasinoPlatform.Game.API/CasinoPlatform.Game.API.csproj" Id="92f0252a-98b9-4ec5-a32b-5750287470ee" />
   <Project Path="src/CasinoPlatform.Game.Application/CasinoPlatform.Game.Application.csproj" Id="8eb09ade-e25e-4898-9f49-fc1eaa0b76be" />
   <Project Path="src/CasinoPlatform.Game.Domain/CasinoPlatform.Game.Domain.csproj" Id="e4b3b9c7-de42-4c91-888b-1ae200db2a74" />
   <Project Path="src/CasinoPlatform.Game.Infrastructure/CasinoPlatform.Game.Infrastructure.csproj" Id="541a8981-e380-4f67-9adf-cc80c7b6ae24" />
+  <Project Path="tests/CasinoPlatform.Game.UnitTests/CasinoPlatform.Game.UnitTests.csproj" Id="9879c577-8a65-4c29-a296-1dcc6f5a5268" />
 </Solution>

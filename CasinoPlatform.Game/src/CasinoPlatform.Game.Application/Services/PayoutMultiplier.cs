@@ -7,12 +7,12 @@ public sealed class PayoutMultiplier : IPayoutMultiplier
 {
     public decimal GenerateMultiplier(int probability)
     {
-        if (probability <= 50)
+        if (probability < 50)
         {
             return 0;
         }
 
-        if (probability <= 90)
+        if (probability < 90)
         {
             return RandomNumberGenerator.GetInt32(101, 201) / 100m;
         }
