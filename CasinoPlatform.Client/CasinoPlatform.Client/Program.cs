@@ -116,7 +116,7 @@ internal static class Program
                             else
                             {
                                 Console.WriteLine(
-                                    $"Your bet was rejected. Your current balance is: {Format(balance)}");
+                                    $"Your bet was rejected. Your current balance is: {Format(round.BalanceAfter ?? 0)}");
                             }
                         }
                         break;
