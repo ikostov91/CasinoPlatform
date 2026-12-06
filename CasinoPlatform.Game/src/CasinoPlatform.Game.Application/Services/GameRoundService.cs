@@ -63,6 +63,7 @@ public class GameRoundService(
                 dto.OperationId,
                 settlementResult.RejectionReason);
             round.Status = RoundStatus.Rejected;
+            round.Outcome = RoundOutcome.Void;
         }
         else
         {

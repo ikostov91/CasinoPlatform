@@ -1,0 +1,76 @@
+name: casino-platform
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 5s
+
+  wallet:
+    build:
+      context: ./CasinoPlatform.Wallet
+      dockerfile: src/CasinoPlatform.Wallet.API/Dockerfile
+    image: casino-platform/wallet:local
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__PostgresConnectionString: "Host=postgres;Port=5432;Database=CasinoPlatform.Wallet;Username=postgres;Password=postgres;"
+    ports:
+      - "5081:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  game:
+    build:
+      context: ./CasinoPlatform.Game
+      dockerfile: src/CasinoPlatform.Game.API/Dockerfile
+    image: casino-platform/game:local
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ASPNETCORE_URLS: http://+:8080
+      ConnectionStrings__PostgresConnectionString: "Host=postgres;Port=5432;Database=CasinoPlatform.Game;Username=postgres;Password=postgres;"
+      WalletClientConfiguration__BaseAddress: http://wallet:8080
+    ports:
+      - "5022:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      wallet:
+        condition: service_started
+
+  # Interactive console app. Run it with:
+  #   docker compose run --rm client
+  # The profile keeps `docker compose up` from starting it detached.
+  client:
+    profiles: ["client"]
+    build:
+      context: ./CasinoPlatform.Client
+      dockerfile: CasinoPlatform.Client/Dockerfile
+    image: casino-platform/client:local
+    stdin_open: true
+    tty: true
+    volumes:
+      # The client reads appsettings.json from its output directory and does not
+      # support environment variable overrides, so replace it with container URLs.
+      - ./docker/client.appsettings.json:/app/appsettings.json:ro
+    depends_on:
+      wallet:
+        condition: service_started
+      game:
+        condition: service_started
+
+volumes:
+  postgres-data:

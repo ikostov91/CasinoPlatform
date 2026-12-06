@@ -13,6 +13,9 @@ FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 ARG BUILD_CONFIGURATION=Release
 WORKDIR /src
 COPY ["src/CasinoPlatform.Wallet.API/CasinoPlatform.Wallet.API.csproj","src/CasinoPlatform.Wallet.API/"]
+COPY ["src/CasinoPlatform.Wallet.Application/CasinoPlatform.Wallet.Application.csproj","src/CasinoPlatform.Wallet.Application/"]
+COPY ["src/CasinoPlatform.Wallet.Domain/CasinoPlatform.Wallet.Domain.csproj","src/CasinoPlatform.Wallet.Domain/"]
+COPY ["src/CasinoPlatform.Wallet.Infrastructure/CasinoPlatform.Wallet.Infrastructure.csproj","src/CasinoPlatform.Wallet.Infrastructure/"]
 RUN dotnet restore "./src/CasinoPlatform.Wallet.API/CasinoPlatform.Wallet.API.csproj"
 COPY . .
 WORKDIR "/src/src/CasinoPlatform.Wallet.API"

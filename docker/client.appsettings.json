@@ -1,0 +1,4 @@
+{
+  "WalletBaseAddress": "http://wallet:8080",
+  "GameBaseAddress": "http://game:8080"
+}

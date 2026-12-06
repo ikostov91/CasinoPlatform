@@ -13,6 +13,9 @@ FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
 ARG BUILD_CONFIGURATION=Release
 WORKDIR /src
 COPY ["src/CasinoPlatform.Game.API/CasinoPlatform.Game.API.csproj","src/CasinoPlatform.Game.API/"]
+COPY ["src/CasinoPlatform.Game.Application/CasinoPlatform.Game.Application.csproj","src/CasinoPlatform.Game.Application/"]
+COPY ["src/CasinoPlatform.Game.Domain/CasinoPlatform.Game.Domain.csproj","src/CasinoPlatform.Game.Domain/"]
+COPY ["src/CasinoPlatform.Game.Infrastructure/CasinoPlatform.Game.Infrastructure.csproj","src/CasinoPlatform.Game.Infrastructure/"]
 RUN dotnet restore "./src/CasinoPlatform.Game.API/CasinoPlatform.Game.API.csproj"
 COPY . .
 WORKDIR "/src/src/CasinoPlatform.Game.API"
